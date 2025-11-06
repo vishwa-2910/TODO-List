@@ -1,0 +1,135 @@
+{
+  "project_info": {
+    "project_number": "978848636201",
+    "firebase_url": "https://apitask-d14a4-default-rtdb.firebaseio.com",
+    "project_id": "apitask-d14a4",
+    "storage_bucket": "apitask-d14a4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978848636201:android:843952af4d5891d8206b38",
+        "android_client_info": {
+          "package_name": "com.vis.todo_list"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "978848636201-amus6kbqu1ehopthkgeqfmrd8ehi4qe2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkT7nYNmKyMdDSSQDf71n0g54Qx1zt8WI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "978848636201-amus6kbqu1ehopthkgeqfmrd8ehi4qe2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "978848636201-6l3qd2a9vm2jnqteuobh033kci4tujnj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weatherapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978848636201:android:0ced9a908a0c98a0206b38",
+        "android_client_info": {
+          "package_name": "com.vishwa.crud_operation"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "978848636201-qqjtgdebb6d00tit5kjor2svemvs5o4h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vishwa.crud_operation",
+            "certificate_hash": "7bc5ea63288ec0ac751f1bdc5ce234d8bb4ffe5a"
+          }
+        },
+        {
+          "client_id": "978848636201-amus6kbqu1ehopthkgeqfmrd8ehi4qe2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkT7nYNmKyMdDSSQDf71n0g54Qx1zt8WI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "978848636201-amus6kbqu1ehopthkgeqfmrd8ehi4qe2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "978848636201-6l3qd2a9vm2jnqteuobh033kci4tujnj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weatherapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978848636201:android:456e1e8ecaa208ba206b38",
+        "android_client_info": {
+          "package_name": "com.viswa.api"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "978848636201-dfoljmdu7o39egs5acdm3cbn2uute74l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.viswa.api",
+            "certificate_hash": "7bc5ea63288ec0ac751f1bdc5ce234d8bb4ffe5a"
+          }
+        },
+        {
+          "client_id": "978848636201-amus6kbqu1ehopthkgeqfmrd8ehi4qe2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkT7nYNmKyMdDSSQDf71n0g54Qx1zt8WI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "978848636201-amus6kbqu1ehopthkgeqfmrd8ehi4qe2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "978848636201-6l3qd2a9vm2jnqteuobh033kci4tujnj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.weatherapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
